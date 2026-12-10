@@ -327,9 +327,9 @@ idna==3.20 \
     --hash=sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44 \
     --hash=sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c
     # via requests
-instagrapi==3.2.22 \
-    --hash=sha256:5fc3f70efd3780be4ab1e5b46e7f049ff27febd547de2ed1a556aa8ae52514c5 \
-    --hash=sha256:a77f215edc7c51fd26012130e2c7c13e5ba256586ee9c589f62e9ecaf9b98bbb
+instagrapi==3.2.26 \
+    --hash=sha256:231e735a257dcd321b6f7734e0c87bbd1c1773c55900e50a4c46305f49583cb4 \
+    --hash=sha256:912abebebd4d006386dc68482abfe24f05354f3807107bc12fe3931d5dfe1825
     # via -r requirements-ig.in
 pillow==13.0.0 \
     --hash=sha256:02464da86f561f410e13b061ec37c3068a9cb557a095494157742d07b3c24a27 \
